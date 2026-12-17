@@ -45,7 +45,7 @@ The portal is a React front end on a small Python server, running in Docker on a
 ## Reach out
 
 - Website: [home.nunerahul.com](https://home.nunerahul.com)
-- LinkedIn: [rahul-reddy-427469143](https://www.linkedin.com/in/rahul-reddy-427469143/)
+- LinkedIn: [nunerahul](https://www.linkedin.com/in/nunerahul)
 - Instagram: [@nunerahul](https://www.instagram.com/nunerahul)
 - Book a call: [cal.com/rahul-nune-qvdyxd/nunerahul](https://cal.com/rahul-nune-qvdyxd/nunerahul)
 - Email: nunerahul@gmail.com
